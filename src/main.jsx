@@ -1,4 +1,4 @@
-import React from 'react';
+ import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { ArrowUpRight, Github, Linkedin, Mail, MapPin, Download, Code2, BrainCircuit, Cloud, Database, ExternalLink, GraduationCap, Award, Menu } from 'lucide-react';
 import './style.css';
@@ -86,9 +86,20 @@ function App() {
       <section className="section" id="projects">
         <div className="section-kicker">03 / SELECTED WORK</div>
         <div className="section-heading"><h2 className="section-title">Things I've <span className="gradient-text">built.</span></h2><p>Academic work and hands-on learning.</p></div>
+
         <article className="project-card">
           <div className="project-visual"><div className="browser"><div className="browser-bar"><i/><i/><i/><span>institution.edu</span></div><div className="mock-site"><div className="mock-nav"><b>EDU<span>.</span></b><div/> <div/> <div/></div><div className="mock-hero"><small>WELCOME TO OUR INSTITUTION</small><strong>Learning today.<br/>Leading tomorrow.</strong><span/></div><div className="mock-blocks"><i/><i/><i/></div></div></div></div>
-          <div className="project-info"><span className="project-type">ACADEMIC PROJECT · FRONTEND</span><h3>Educational Institution Website</h3><p>Designed and developed a website for an educational institution using HTML, CSS, and JavaScript. Focused on a clear content structure, consistent page layouts, and easy navigation so visitors can quickly find institutional information.</p><div className="tags"><span className="tag">HTML</span><span className="tag">CSS</span><span className="tag">JavaScript</span></div><div className="project-foot"><span>Academic project</span><span className="project-link">Case study <ArrowUpRight size={16}/></span></div></div>
+          <div className="project-info"><span className="project-type">ACADEMIC PROJECT · FRONTEND</span><h3>Ramana Vidyaniketan Website</h3><p>Designed and developed a website for Ramana Vidyaniketan using HTML, CSS, and JavaScript. Focused on a clear content structure, consistent page layouts, and easy navigation so visitors can quickly find institutional information.</p><div className="tags"><span className="tag">HTML</span><span className="tag">CSS</span><span className="tag">JavaScript</span></div><div className="project-foot project-links"><span>Academic project</span><a href="https://github.com/johnwiclef/Ramana-vidyaniketan" target="_blank" rel="noreferrer">GitHub <ExternalLink size={15}/></a></div></div>
+        </article>
+
+        <article className="project-card additional-project">
+          <div className="project-visual project-visual-threadly"><div className="project-preview"><span className="preview-label">THREADLY STORE</span><strong>Style that<br/><span>speaks.</span></strong><div className="preview-lines"><i/><i/><i/></div></div></div>
+          <div className="project-info"><span className="project-type">WEB DEVELOPMENT</span><h3>Threadly Store</h3><p>An e-commerce storefront project. Explore the source code on GitHub or visit the live website.</p><div className="tags"><span className="tag">GitHub</span><span className="tag">Vercel</span></div><div className="project-foot project-links"><a href="https://github.com/johnwiclef/threadly-store" target="_blank" rel="noreferrer">GitHub <ExternalLink size={15}/></a><a href="https://threadly-store-9j3h.vercel.app/" target="_blank" rel="noreferrer">Live demo <ExternalLink size={15}/></a></div></div>
+        </article>
+
+        <article className="project-card additional-project">
+          <div className="project-visual project-visual-phishwraith"><div className="project-preview"><span className="preview-label">PHISHWRAITH</span><strong>Think secure.<br/><span>Stay aware.</span></strong><div className="preview-shield"><Code2 size={30}/></div></div></div>
+          <div className="project-info"><span className="project-type">CYBERSECURITY PROJECT</span><h3>Phishwraith</h3><p>A project exploring phishing and cybersecurity. Visit the GitHub repository to view the source code and project details.</p><div className="tags"><span className="tag">GitHub</span><span className="tag">Cybersecurity</span></div><div className="project-foot project-links"><a href="https://github.com/johnwiclef/Phishwraith" target="_blank" rel="noreferrer">GitHub <ExternalLink size={15}/></a></div></div>
         </article>
         <p className="project-note">More projects will be added as I build and publish them.</p>
       </section>
