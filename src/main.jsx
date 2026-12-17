@@ -40,7 +40,7 @@ function App() {
           <p className="hero-description">I enjoy building for the web, exploring emerging AI technologies, and turning ideas into useful digital experiences. Currently pursuing my MCA at St. Joseph's University, Bengaluru.</p>
           <div className="hero-actions">
             <a className="button primary" href="#projects">Explore my work <ArrowUpRight size={17}/></a>
-            <a className="button secondary" href="/John-Wiclef-Thomas-Mathew-Resume.pdf" target="_blank" rel="noreferrer"><Download size={17}/> Download résumé</a>
+            <a className="button secondary" href="\John_Wiclef_.pdf" target="_blank" rel="noreferrer"><Download size={17}/> Download résumé</a>
           </div>
           <div className="hero-socials">
             <a href="mailto:johnwiclef13@gmail.com" aria-label="Email"><Mail size={18}/></a>
